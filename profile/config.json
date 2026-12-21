@@ -1,0 +1,107 @@
+{
+  "username": "hussaini021",
+  "headerName": "MURTAZA",
+  "fullName": "Murtaza Hussaini",
+  "role": "Software Engineer, AI & Python",
+  "location": "Kabul, Afghanistan",
+  "about": [
+    {
+      "message": "Building AfghanExchange & Nawa Assistant Android apps",
+      "date": "today"
+    },
+    {
+      "message": "Deepening skills in AI Agents & Android architecture",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped Noor Android app",
+      "date": "last month"
+    },
+    {
+      "message": "init: started software engineering & Python journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "C#", "slug": "csharp" },
+    { "name": "Cursor", "slug": "cursor" },
+    { "name": "AI", "slug": "openai" },
+    { "name": "Android", "slug": "android" },
+    { "name": "CCNA", "slug": "cisco" },
+    { "name": "Security+", "slug": "comptia" }
+  ],
+  "projects": [
+    {
+      "name": "MH-System-Toolbox",
+      "url": "https://github.com/hussaini021/MH-System-Toolbox",
+      "description": "All-in-one system utility & maintenance toolbox.",
+      "language": "Python",
+      "tags": ["toolbox", "automation", "windows"]
+    },
+    {
+      "name": "usb-scan-tool",
+      "url": "https://github.com/hussaini021/usb-scan-tool",
+      "description": "Security utility for scanning and inspecting USB drives.",
+      "language": "Python",
+      "tags": ["security", "usb", "scanner"]
+    },
+    {
+      "name": "Noor",
+      "url": "https://github.com/hussaini021/Noor",
+      "description": "Clean and thoughtful Android application.",
+      "language": "Java",
+      "tags": ["android", "mobile", "app"]
+    },
+    {
+      "name": "hussaini021",
+      "url": "https://github.com/hussaini021/hussaini021",
+      "description": "Animated contribution-square GitHub profile cards.",
+      "language": "JavaScript",
+      "tags": ["svg", "github-actions", "profile"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@hussaini021",
+      "url": "https://github.com/hussaini021",
+      "slug": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "hussaini-murtaza021",
+      "url": "https://www.linkedin.com/in/hussaini-murtaza021",
+      "slug": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "murtazaom.167@gmail.com",
+      "url": "mailto:murtazaom.167@gmail.com",
+      "slug": "gmail"
+    },
+    {
+      "name": "Portfolio",
+      "handle": "Projects",
+      "url": "https://github.com/hussaini021?tab=repositories",
+      "slug": "code"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "shades": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "shades": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
