@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="74" viewBox="0 0 1280 74">
+  <style>
+    text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes popLoop {
+      0% { opacity: 0.15; transform: scale(0.8); }
+      12% { opacity: 1; transform: scale(1); }
+      82% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0.15; transform: scale(0.85); }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: popLoop 12s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .bar, .line { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="1278" height="72" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+  
+  
+    <text x="44" y="44" fill="#E1141A" font-size="18" font-weight="700">● projects</text>
+    <text x="166" y="44" fill="#7A5E5A" font-size="14">pinned repositories</text>
+  
+</svg>
